@@ -63,6 +63,8 @@
 | [KLING AI](https://klingai.com/text-to-video/new) | Text-to-Image, Image to video | 🆓💲🔐 |
 | [Hailuo AI](https://hailuoai.video/) | AI video generation text-to-Image | 🆓💲 |
 
+
+- [ViralForge](https://github.com/fendouai/ViralForge) - Open-source local video structure analysis and editable project/variant exports; generation models are not fully integrated.
 ## 💻 Coding Assistants
 
 | Tool | Description | Pricing |
