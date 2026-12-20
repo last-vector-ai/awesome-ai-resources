@@ -29,6 +29,7 @@
 
 | Model | Developer | Primary Focus | Key Features |
 |-------|-----------|---------------|--------------|
+| [SealedIn](https://sealedin.ai/) | SealedIn | Privacy-focused AI router | No registration; uncensored models and abliterated routes; prepaid inference, free MCP discovery |
 | [GPT-4](https://chatgpt.com/) | OpenAI | General-purpose | Advanced conversational abilities |
 | [Claude](https://claude.ai/new) | Anthropic | Ethical interactions | Context maintenance in multi-turn chats |
 | [Perplexity](https://www.perplexity.ai/) | Perplexity AI | Information retrieval | Real-time web search integration |
