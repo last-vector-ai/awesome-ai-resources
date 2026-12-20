@@ -76,6 +76,7 @@
 | [v0](https://v0.dev/) | Chat to code React components | 🆓💲 |
 | [Cline](https://github.com/cline/cline) | VSCode extension for AI code editing | 🆓 |
 | [Cody](https://sourcegraph.com/cody) | VSCode based AI coding assistant | 🆓💲 |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | Freemium |
 
 ## 🔊 Speech Recognition & Synthesis
 
