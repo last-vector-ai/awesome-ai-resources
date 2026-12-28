@@ -62,6 +62,7 @@
 | [D-ID](https://www.d-id.com/) | AI video creation with digital avatars | 🆓💲 |
 | [KLING AI](https://klingai.com/text-to-video/new) | Text-to-Image, Image to video | 🆓💲🔐 |
 | [Hailuo AI](https://hailuoai.video/) | AI video generation text-to-Image | 🆓💲 |
+| [LobbyClip](https://www.lobbyclip.com/) | Turns two authorized photos into a short AI duo video; 1–15 seconds, 480p/720p MP4 | 💲 (one-time credits from $4.99; limited one-use trial) |
 
 ## 💻 Coding Assistants
 
